@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NHI JUDY - Thời Trang Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="#" class="logo">NHI <span>JUDY</span></a>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link active">Trang Chủ</a>
+                <a href="#categories" class="nav-link">Danh Mục</a>
+                <a href="#products" class="nav-link">Sản Phẩm</a>
+                <a href="#about" class="nav-link">Về Chúng Tôi</a>
+                <a href="#contact" class="nav-link">Liên Hệ</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn search-btn" id="searchBtn" aria-label="Tìm kiếm">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Giỏ hàng">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <input type="text" class="search-input" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+            <button class="search-close" id="searchClose" aria-label="Đóng">&times;</button>
+        </div>
+    </div>
+
+    <!-- Hero Banner -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-subtitle">Bộ Sưu Tập Xuân Hè 2026</p>
+            <h1 class="hero-title">Phong Cách<br>Thời Thượng</h1>
+            <p class="hero-desc">Khám phá những xu hướng thời trang mới nhất với chất liệu cao cấp và thiết kế tinh tế dành riêng cho bạn.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Mua Ngay</a>
+                <a href="#categories" class="btn btn-outline">Khám Phá</a>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="hero-circle"></div>
+            <div class="hero-circle hero-circle-2"></div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Danh Mục Sản Phẩm</h2>
+                <p class="section-desc">Khám phá các bộ sưu tập đa dạng của chúng tôi</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" data-category="ao">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.47a1 1 0 00.99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.84l.58-3.47a2 2 0 00-1.34-2.23z"/></svg>
+                    </div>
+                    <h3>Áo</h3>
+                    <p>Sơ mi, thun, khoác</p>
+                </div>
+                <div class="category-card" data-category="quan">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 2h16v6l-4 14H8L4 8V2z"/><line x1="4" y1="8" x2="20" y2="8"/><line x1="12" y1="8" x2="12" y2="22"/></svg>
+                    </div>
+                    <h3>Quần</h3>
+                    <p>Jean, tây, short</p>
+                </div>
+                <div class="category-card" data-category="vay">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2h8l2 10H6L8 2z"/><path d="M6 12l-2 10h16l-2-10"/><line x1="12" y1="2" x2="12" y2="6"/></svg>
+                    </div>
+                    <h3>Váy / Đầm</h3>
+                    <p>Đầm dạo phố, công sở</p>
+                </div>
+                <div class="category-card" data-category="phukien">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a4 4 0 00-8 0v2"/></svg>
+                    </div>
+                    <h3>Phụ Kiện</h3>
+                    <p>Túi, mũ, kính, thắt lưng</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotion Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <span class="promo-tag">Ưu Đãi Đặc Biệt</span>
+                <h2>Giảm Đến <span class="highlight">50%</span></h2>
+                <p>Cho tất cả sản phẩm mới trong bộ sưu tập Xuân Hè. Áp dụng từ nay đến hết 30/04/2026.</p>
+                <a href="#products" class="btn btn-primary">Xem Ngay</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+                <p class="section-desc">Những thiết kế được yêu thích nhất</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Tất Cả</button>
+                <button class="filter-btn" data-filter="ao">Áo</button>
+                <button class="filter-btn" data-filter="quan">Quần</button>
+                <button class="filter-btn" data-filter="vay">Váy / Đầm</button>
+                <button class="filter-btn" data-filter="phukien">Phụ Kiện</button>
+            </div>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-placeholder"></div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Về NHI JUDY</h2>
+                    <p>Chào mừng bạn đến với <strong>NHI JUDY</strong> - thương hiệu thời trang hàng đầu dành cho những người yêu phong cách và cá tính.</p>
+                    <p>Chúng tôi tin rằng thời trang không chỉ là quần áo, mà còn là cách bạn thể hiện bản thân. Với sứ mệnh mang đến những sản phẩm chất lượng cao, thiết kế tinh tế và giá cả hợp lý, NHI JUDY cam kết đồng hành cùng phong cách của bạn mỗi ngày.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Khách hàng</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Mẫu thiết kế</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Hài lòng</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">NHI <span>JUDY</span></h3>
+                    <p>Thời trang cho mọi phong cách. Chất lượng tạo nên sự khác biệt.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="#" aria-label="TikTok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.73a8.19 8.19 0 004.76 1.52V6.8a4.83 4.83 0 01-1-.11z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Kết</h4>
+                    <ul>
+                        <li><a href="#home">Trang Chủ</a></li>
+                        <li><a href="#categories">Danh Mục</a></li>
+                        <li><a href="#products">Sản Phẩm</a></li>
+                        <li><a href="#about">Về Chúng Tôi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hỗ Trợ</h4>
+                    <ul>
+                        <li><a href="#">Hướng Dẫn Mua Hàng</a></li>
+                        <li><a href="#">Chính Sách Đổi Trả</a></li>
+                        <li><a href="#">Chính Sách Vận Chuyển</a></li>
+                        <li><a href="#">Câu Hỏi Thường Gặp</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Hệ</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            123 Nguyễn Huệ, Q.1, TP.HCM
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            0123 456 789
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            info@nhijudy.vn
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NHI JUDY. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Giỏ Hàng</h3>
+            <button class="cart-close" id="cartClose" aria-label="Đóng">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <p>Giỏ hàng của bạn đang trống</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Tổng cộng:</span>
+                <span class="total-price" id="totalPrice">0₫</span>
+            </div>
+            <button class="btn btn-primary btn-full">Thanh Toán</button>
+        </div>
+    </aside>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Lên đầu trang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
