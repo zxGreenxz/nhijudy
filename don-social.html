@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NHI JUDY - Đơn Social</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="don-social.css">
+</head>
+<body>
+    <!-- Top Navigation Tabs -->
+    <nav class="top-tabs">
+        <a href="index.html" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            Quản Lý Đơn Hàng
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+            Gán Sản Phẩm - STT
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+            Thống Kê
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Báo Cáo Tổng Hợp
+        </a>
+        <a href="don-social.html" class="tab-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Đơn Social
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+            Bill Đã Xóa
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            KPI - HOA HỒNG
+        </a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="page-title-area">
+                <div class="page-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                </div>
+                <div>
+                    <h1>Đơn Social</h1>
+                    <p>Quản lý đơn hàng từ các kênh mạng xã hội</p>
+                </div>
+            </div>
+            <div class="page-actions">
+                <button class="btn btn-primary" id="btnCreateOrder">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    Tạo đơn mới
+                </button>
+                <button class="btn btn-success" id="btnBulkTag">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                    Gán Tag Hàng Loạt
+                </button>
+                <button class="btn btn-purple" id="btnColumnSettings">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                    Cài đặt cột
+                </button>
+            </div>
+        </div>
+
+        <!-- Filters Section -->
+        <div class="filters-section">
+            <div class="filters-row">
+                <div class="search-box">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                    <input type="text" id="searchInput" placeholder="Tìm theo tên, SĐT, mã đơn...">
+                </div>
+                <div class="date-filters">
+                    <button class="date-btn active" data-range="all">Tất cả</button>
+                    <button class="date-btn" data-range="today">Hôm nay</button>
+                    <button class="date-btn" data-range="yesterday">Hôm qua</button>
+                    <button class="date-btn" data-range="3d">3N</button>
+                    <button class="date-btn" data-range="7d">7N</button>
+                    <button class="date-btn" data-range="15d">15N</button>
+                    <input type="date" id="customDate" class="date-input">
+                </div>
+            </div>
+            <div class="filters-row">
+                <div class="filter-group">
+                    <label>Trạng thái:</label>
+                    <select id="filterStatus">
+                        <option value="">Tất cả</option>
+                        <option value="new">Mới</option>
+                        <option value="confirmed">Đã xác nhận</option>
+                        <option value="shipping">Đang giao</option>
+                        <option value="completed">Hoàn thành</option>
+                        <option value="cancelled">Đã hủy</option>
+                        <option value="returned">Trả hàng</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Nguồn:</label>
+                    <select id="filterSource">
+                        <option value="">Tất cả</option>
+                        <option value="facebook">Facebook</option>
+                        <option value="instagram">Instagram</option>
+                        <option value="tiktok">TikTok</option>
+                        <option value="zalo">Zalo</option>
+                        <option value="shopee">Shopee</option>
+                        <option value="other">Khác</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>TAG:</label>
+                    <select id="filterTag">
+                        <option value="">Tất cả</option>
+                        <option value="vip">VIP</option>
+                        <option value="regular">Thường</option>
+                        <option value="wholesale">Sỉ</option>
+                    </select>
+                </div>
+                <div class="results-count">
+                    <span id="resultsCount">0</span> kết quả
+                    <button class="btn-refresh" id="btnRefresh" title="Làm mới">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Orders Table -->
+        <div class="table-container">
+            <table class="orders-table" id="ordersTable">
+                <thead>
+                    <tr>
+                        <th class="col-check"><input type="checkbox" id="checkAll"></th>
+                        <th class="col-actions">Thao tác</th>
+                        <th class="col-stt">STT</th>
+                        <th class="col-tag">TAG</th>
+                        <th class="col-customer">Khách hàng</th>
+                        <th class="col-phone">SĐT</th>
+                        <th class="col-chat">Chat</th>
+                        <th class="col-products">Sản phẩm</th>
+                        <th class="col-post">Bài Post</th>
+                        <th class="col-total">Tổng</th>
+                        <th class="col-date">Ngày tạo</th>
+                        <th class="col-status">Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody id="ordersBody">
+                </tbody>
+            </table>
+            <div class="empty-state" id="emptyState">
+                <div class="empty-icon">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </div>
+                <p class="empty-text">Không có đơn hàng nào</p>
+                <p class="empty-hint">Nhấn "Tạo đơn mới" để bắt đầu</p>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination-bar">
+            <span id="paginationInfo">Hiển thị 0 - 0 của 0</span>
+            <div class="pagination-controls">
+                <button class="page-btn" id="btnPrevPage" disabled>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <div class="page-numbers" id="pageNumbers"></div>
+                <button class="page-btn" id="btnNextPage" disabled>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Create/Edit Order Modal -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tạo đơn mới</h2>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="orderId">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Khách hàng <span class="required">*</span></label>
+                        <input type="text" id="orderCustomer" placeholder="Tên khách hàng" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại <span class="required">*</span></label>
+                        <input type="tel" id="orderPhone" placeholder="0xxx xxx xxx" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Nguồn</label>
+                        <select id="orderSource">
+                            <option value="facebook">Facebook</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="tiktok">TikTok</option>
+                            <option value="zalo">Zalo</option>
+                            <option value="shopee">Shopee</option>
+                            <option value="other">Khác</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>TAG</label>
+                        <select id="orderTag">
+                            <option value="">-- Chọn --</option>
+                            <option value="vip">VIP</option>
+                            <option value="regular">Thường</option>
+                            <option value="wholesale">Sỉ</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Sản phẩm</label>
+                    <div class="products-list" id="productsList">
+                        <div class="product-row">
+                            <input type="text" class="product-name-input" placeholder="Tên sản phẩm">
+                            <input type="number" class="product-qty-input" placeholder="SL" min="1" value="1">
+                            <input type="number" class="product-price-input" placeholder="Giá" min="0">
+                            <button class="btn-remove-product" title="Xóa">&times;</button>
+                        </div>
+                    </div>
+                    <button class="btn-add-product" id="btnAddProduct">+ Thêm sản phẩm</button>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Bài Post / Link</label>
+                        <input type="text" id="orderPost" placeholder="Link bài post hoặc mô tả">
+                    </div>
+                    <div class="form-group">
+                        <label>Trạng thái</label>
+                        <select id="orderStatus">
+                            <option value="new">Mới</option>
+                            <option value="confirmed">Đã xác nhận</option>
+                            <option value="shipping">Đang giao</option>
+                            <option value="completed">Hoàn thành</option>
+                            <option value="cancelled">Đã hủy</option>
+                            <option value="returned">Trả hàng</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Chat / Ghi chú</label>
+                    <textarea id="orderChat" rows="3" placeholder="Nội dung chat hoặc ghi chú..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Địa chỉ giao hàng</label>
+                    <textarea id="orderAddress" rows="2" placeholder="Địa chỉ nhận hàng..."></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="btnCancelOrder">Hủy</button>
+                <button class="btn btn-primary" id="btnSaveOrder">Lưu đơn hàng</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bulk Tag Modal -->
+    <div class="modal-overlay" id="bulkTagModal">
+        <div class="modal modal-sm">
+            <div class="modal-header">
+                <h2>Gán Tag Hàng Loạt</h2>
+                <button class="modal-close" id="bulkTagClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p class="bulk-info">Đã chọn <span id="selectedCount">0</span> đơn hàng</p>
+                <div class="form-group">
+                    <label>Chọn TAG</label>
+                    <select id="bulkTagSelect">
+                        <option value="">-- Chọn TAG --</option>
+                        <option value="vip">VIP</option>
+                        <option value="regular">Thường</option>
+                        <option value="wholesale">Sỉ</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="btnCancelBulkTag">Hủy</button>
+                <button class="btn btn-success" id="btnApplyBulkTag">Áp dụng</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="don-social.js"></script>
+</body>
+</html>
