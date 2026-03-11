@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NHI JUDY - Chi Tiết Quyền</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="detail-permission.css">
+</head>
+<body>
+    <!-- Top Navigation Tabs -->
+    <nav class="top-tabs">
+        <a href="index.html" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            Quản Lý Đơn Hàng
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+            Gán Sản Phẩm - STT
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+            Thống Kê
+        </a>
+        <a href="#" class="tab-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Báo Cáo Tổng Hợp
+        </a>
+        <a href="detail-permission.html" class="tab-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Chi Tiết Quyền
+        </a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="page-title-area">
+                <div class="page-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                </div>
+                <div>
+                    <h1>Chi Tiết Quyền</h1>
+                    <p>Quản lý quyền truy cập cho từng trang</p>
+                </div>
+            </div>
+            <div class="page-actions">
+                <button class="btn btn-outline" id="btnResetAll">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>
+                    Reset Tất Cả
+                </button>
+                <button class="btn btn-primary" id="btnSave">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+                    Lưu Thay Đổi
+                </button>
+            </div>
+        </div>
+
+        <!-- Role Selector -->
+        <div class="role-section">
+            <div class="role-header">
+                <h2>Chọn vai trò</h2>
+                <p>Chọn vai trò có sẵn hoặc tùy chỉnh quyền thủ công</p>
+            </div>
+            <div class="role-cards" id="roleCards">
+                <!-- Role cards rendered by JS -->
+            </div>
+        </div>
+
+        <!-- Permission Table -->
+        <div class="permission-section">
+            <div class="permission-header">
+                <h2>Bảng quyền chi tiết</h2>
+                <div class="permission-actions">
+                    <button class="btn btn-sm btn-outline" id="btnCheckAll">Chọn tất cả</button>
+                    <button class="btn btn-sm btn-outline" id="btnUncheckAll">Bỏ chọn tất cả</button>
+                </div>
+            </div>
+
+            <div class="permission-table-wrapper">
+                <table class="permission-table" id="permissionTable">
+                    <thead>
+                        <tr>
+                            <th class="col-page">Trang</th>
+                            <th class="col-action">Xem</th>
+                            <th class="col-action">Sử dụng</th>
+                        </tr>
+                    </thead>
+                    <tbody id="permissionBody">
+                        <!-- Rendered by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Toast notification -->
+        <div class="toast" id="toast">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span id="toastMessage">Đã lưu thành công!</span>
+        </div>
+    </main>
+
+    <script src="permissions.js"></script>
+    <script src="detail-permission.js"></script>
+</body>
+</html>

@@ -1,0 +1,510 @@
+/* ============================================
+   NHI JUDY - Detail Permission Page Styles
+   ============================================ */
+
+/* ---- Reset & Base ---- */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: #f5f7fa;
+    color: #2d3436;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ---- Top Navigation Tabs ---- */
+.top-tabs {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    background: #fff;
+    border-bottom: 2px solid #eee;
+    padding: 0 16px;
+    overflow-x: auto;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.tab-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 20px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #636e72;
+    text-decoration: none;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.tab-item:hover {
+    color: #6c5ce7;
+    background: #f8f7ff;
+}
+
+.tab-item.active {
+    color: #6c5ce7;
+    border-bottom-color: #6c5ce7;
+    font-weight: 600;
+}
+
+.tab-item svg {
+    flex-shrink: 0;
+}
+
+/* ---- Main Content ---- */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+}
+
+/* ---- Page Header ---- */
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.page-title-area {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.page-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.3);
+}
+
+.page-title-area h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2d3436;
+}
+
+.page-title-area p {
+    font-size: 14px;
+    color: #636e72;
+    margin-top: 2px;
+}
+
+.page-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* ---- Buttons ---- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(108, 92, 231, 0.4);
+}
+
+.btn-outline {
+    background: #fff;
+    color: #636e72;
+    border: 1.5px solid #dfe6e9;
+}
+
+.btn-outline:hover {
+    border-color: #6c5ce7;
+    color: #6c5ce7;
+    background: #f8f7ff;
+}
+
+.btn-sm {
+    padding: 6px 14px;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+/* ---- Role Section ---- */
+.role-section {
+    margin-bottom: 32px;
+}
+
+.role-header {
+    margin-bottom: 16px;
+}
+
+.role-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2d3436;
+}
+
+.role-header p {
+    font-size: 13px;
+    color: #636e72;
+    margin-top: 4px;
+}
+
+.role-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.role-card {
+    background: #fff;
+    border: 2px solid #eee;
+    border-radius: 14px;
+    padding: 18px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.role-card:hover {
+    border-color: #a29bfe;
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.1);
+}
+
+.role-card.active {
+    border-color: #6c5ce7;
+    background: #f8f7ff;
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.15);
+}
+
+.role-card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #2d3436;
+    margin-bottom: 6px;
+}
+
+.role-card-desc {
+    font-size: 12px;
+    color: #636e72;
+    line-height: 1.5;
+}
+
+.role-card.active .role-card-title {
+    color: #6c5ce7;
+}
+
+/* ---- Permission Section ---- */
+.permission-section {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    overflow: hidden;
+}
+
+.permission-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-bottom: 1px solid #eee;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.permission-header h2 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.permission-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* ---- Permission Table ---- */
+.permission-table-wrapper {
+    overflow-x: auto;
+}
+
+.permission-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.permission-table th {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #636e72;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 14px 24px;
+    text-align: left;
+    background: #fafbfc;
+    border-bottom: 1px solid #eee;
+}
+
+.permission-table th.col-action {
+    text-align: center;
+    width: 120px;
+}
+
+.permission-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: middle;
+}
+
+.permission-table tr:last-child td {
+    border-bottom: none;
+}
+
+.permission-table tr:hover {
+    background: #fafbfc;
+}
+
+.permission-table tr.highlight {
+    background: #f0edff;
+}
+
+.permission-table tr.highlight:hover {
+    background: #e8e4ff;
+}
+
+/* ---- Page Info Cell ---- */
+.page-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.page-info-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.page-info-icon.icon-shopping-bag { background: #dfe6e9; color: #636e72; }
+.page-info-icon.icon-link { background: #ffeaa7; color: #d68910; }
+.page-info-icon.icon-bar-chart { background: #81ecec; color: #00b894; }
+.page-info-icon.icon-file-text { background: #fab1a0; color: #e17055; }
+.page-info-icon.icon-share-2 { background: #a29bfe; color: #6c5ce7; }
+.page-info-icon.icon-trash-2 { background: #ff7675; color: #d63031; }
+.page-info-icon.icon-users { background: #fdcb6e; color: #e17055; }
+.page-info-icon.icon-message-circle { background: #55efc4; color: #00b894; }
+
+.page-info-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.page-info-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2d3436;
+}
+
+.page-info-desc {
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 2px;
+}
+
+/* ---- Toggle Switch ---- */
+.toggle-cell {
+    text-align: center;
+}
+
+.toggle {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 26px;
+}
+
+.toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #dfe6e9;
+    border-radius: 26px;
+    transition: all 0.3s;
+}
+
+.toggle-slider::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: all 0.3s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.toggle input:checked + .toggle-slider {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+}
+
+.toggle input:checked + .toggle-slider::before {
+    transform: translateX(22px);
+}
+
+.toggle input:disabled + .toggle-slider {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ---- Inbox Chat Highlight Badge ---- */
+.badge-new {
+    display: inline-block;
+    background: linear-gradient(135deg, #00b894, #55efc4);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-left: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ---- Toast ---- */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #00b894;
+    color: #fff;
+    padding: 14px 24px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 8px 24px rgba(0, 184, 148, 0.3);
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.toast.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.toast.error {
+    background: #d63031;
+    box-shadow: 0 8px 24px rgba(214, 48, 49, 0.3);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+    .top-tabs {
+        padding: 0 8px;
+    }
+
+    .tab-item {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 16px 12px 40px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-title-area h1 {
+        font-size: 20px;
+    }
+
+    .role-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .permission-table th,
+    .permission-table td {
+        padding: 12px 14px;
+    }
+
+    .page-info-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 8px;
+    }
+
+    .page-info-name {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .role-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .page-actions {
+        width: 100%;
+    }
+
+    .page-actions .btn {
+        flex: 1;
+        justify-content: center;
+    }
+}
