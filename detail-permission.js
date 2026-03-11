@@ -29,29 +29,6 @@ const PAGE_DESCRIPTIONS = {
 // ---- State ----
 const currentUserId = 'default_user';
 let currentPermissions = loadPermissions(currentUserId);
-let selectedRole = null;
-
-// ---- Render Role Cards ----
-function renderRoleCards() {
-    const container = document.getElementById('roleCards');
-    container.innerHTML = Object.entries(ROLE_PRESETS).map(([key, role]) => `
-        <div class="role-card ${selectedRole === key ? 'active' : ''}" data-role="${key}">
-            <div class="role-card-title">${role.label}</div>
-            <div class="role-card-desc">${role.description}</div>
-        </div>
-    `).join('');
-
-    // Bind click events
-    container.querySelectorAll('.role-card').forEach(card => {
-        card.addEventListener('click', () => {
-            const role = card.dataset.role;
-            selectedRole = role;
-            currentPermissions = JSON.parse(JSON.stringify(ROLE_PRESETS[role].permissions));
-            renderRoleCards();
-            renderPermissionTable();
-        });
-    });
-}
 
 // ---- Render Permission Table ----
 function renderPermissionTable() {
@@ -119,10 +96,6 @@ function renderPermissionTable() {
                 const useToggle = tbody.querySelector(`input[data-page="${pageKey}"][data-action="use"]`);
                 if (useToggle) useToggle.checked = false;
             }
-
-            // Deselect role card since user customized
-            selectedRole = null;
-            renderRoleCards();
         });
     });
 }
@@ -145,8 +118,6 @@ document.getElementById('btnSave').addEventListener('click', () => {
 
 document.getElementById('btnResetAll').addEventListener('click', () => {
     currentPermissions = getDefaultPermissions();
-    selectedRole = null;
-    renderRoleCards();
     renderPermissionTable();
     showToast('Đã reset tất cả quyền!');
 });
@@ -155,8 +126,6 @@ document.getElementById('btnCheckAll').addEventListener('click', () => {
     Object.keys(currentPermissions).forEach(key => {
         currentPermissions[key] = { view: true, use: true };
     });
-    selectedRole = null;
-    renderRoleCards();
     renderPermissionTable();
 });
 
@@ -164,13 +133,10 @@ document.getElementById('btnUncheckAll').addEventListener('click', () => {
     Object.keys(currentPermissions).forEach(key => {
         currentPermissions[key] = { view: false, use: false };
     });
-    selectedRole = null;
-    renderRoleCards();
     renderPermissionTable();
 });
 
 // ---- Init ----
 document.addEventListener('DOMContentLoaded', () => {
-    renderRoleCards();
     renderPermissionTable();
 });

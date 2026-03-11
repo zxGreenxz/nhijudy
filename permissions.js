@@ -99,64 +99,6 @@ function getDefaultPermissions() {
     return defaults;
 }
 
-// ---- Role Presets ----
-const ROLE_PRESETS = {
-    admin: {
-        label: 'Admin',
-        description: 'Toàn quyền truy cập và sử dụng tất cả trang',
-        permissions: (() => {
-            const perms = {};
-            Object.values(PERMISSIONS).forEach(perm => {
-                perms[perm.key] = {};
-                Object.values(perm.actions).forEach(action => {
-                    perms[perm.key][action.key] = true;
-                });
-            });
-            return perms;
-        })()
-    },
-    manager: {
-        label: 'Quản lý',
-        description: 'Xem và sử dụng hầu hết các trang',
-        permissions: (() => {
-            const perms = getDefaultPermissions();
-            // Manager can view and use most pages
-            perms.order_management = { view: true, use: true };
-            perms.product_assign = { view: true, use: true };
-            perms.statistics = { view: true, use: true };
-            perms.report = { view: true, use: false };
-            perms.social_order = { view: true, use: true };
-            perms.deleted_bill = { view: true, use: false };
-            perms.kpi_commission = { view: true, use: false };
-            perms.inbox_chat = { view: true, use: true };
-            return perms;
-        })()
-    },
-    staff: {
-        label: 'Nhân viên',
-        description: 'Quyền hạn cơ bản để xử lý đơn hàng',
-        permissions: (() => {
-            const perms = getDefaultPermissions();
-            perms.order_management = { view: true, use: true };
-            perms.social_order = { view: true, use: true };
-            perms.inbox_chat = { view: true, use: true };
-            return perms;
-        })()
-    },
-    viewer: {
-        label: 'Chỉ xem',
-        description: 'Chỉ có quyền xem, không thao tác',
-        permissions: (() => {
-            const perms = getDefaultPermissions();
-            Object.keys(perms).forEach(key => {
-                perms[key].view = true;
-                perms[key].use = false;
-            });
-            return perms;
-        })()
-    }
-};
-
 // ---- LocalStorage helpers ----
 const STORAGE_KEY = 'nhijudy_permissions';
 
